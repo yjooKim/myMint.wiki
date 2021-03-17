@@ -5,3 +5,4 @@
 * 학생 개인별 진도에 맞게 Textbook을 함께 읽어내면서, 개인화된 학습 진도를 튜닝하여 수학을 자연스럽게 익히도록 하는 교육 서비스 
 
 ## Prototype for MathTune
+[자세히 보기 ](https://github.com/yjooKim/myMint/wiki/Prototype-test-V1-test-result)
